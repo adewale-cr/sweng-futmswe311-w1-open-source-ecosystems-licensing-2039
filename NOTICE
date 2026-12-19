@@ -1,0 +1,8 @@
+SWE311 Lab 1.1 - License Compliance Audit & SPDX Integration
+Copyright 2026 SWE311 Lab contributors
+
+This project is licensed under the Apache License, Version 2.0; see LICENSE.
+The npm dependencies listed in swe311-lab01/package.json are separately
+licensed by their respective copyright holders and are not relicensed by this
+notice. Consult each dependency's license and preserve applicable notices
+when redistributing those dependencies.
